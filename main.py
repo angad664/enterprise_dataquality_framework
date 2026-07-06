@@ -14,7 +14,7 @@ def main():
 
     df = spark.read.format("csv").option("header", "true") \
         .option("inferSchema", "true") \
-        .csv("entities/data/customer/customer_support_tickets.csv")
+        .csv("entities/data/customer_support_tickets.csv")
 
     df.show(20,truncate=False)
 
